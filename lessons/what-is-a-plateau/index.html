@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta name="color-scheme" content="dark only"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What a plateau really is | OMR lessons</title><meta name="description" content="A week without change isn’t a plateau. Three or four weeks of a flat trend might be."><meta name="theme-color" content="#08090a">
+<link rel="canonical" href="https://joinomr.com/lessons/what-is-a-plateau/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="OMR"><meta property="og:title" content="What a plateau really is | OMR lessons">
+<meta property="og:description" content="A week without change isn’t a plateau. Three or four weeks of a flat trend might be."><meta property="og:url" content="https://joinomr.com/lessons/what-is-a-plateau/">
+<meta property="og:image" content="https://joinomr.com/media/share.jpg?v=2"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-420 -420 840 840'%3E%3Crect x='-420' y='-420' width='840' height='840' fill='%230b0c0c'/%3E%3Cg fill='none' stroke='%231fbfa8'%3E%3Ccircle r='360' stroke-width='60'/%3E%3Ccircle r='230' stroke-width='60'/%3E%3C/g%3E%3Ccircle r='90' fill='%231fbfa8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b0c0c;--ink-2:#151817;--ink-3:#1c201f;--line:#262a29;--bone:#f1efea;--mute:#9a9893;--accent:#1fbfa8}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{background:var(--ink);color:#d4d1cb;font-family:Archivo,system-ui,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--bone)}
+header{position:sticky;top:0;z-index:5;background:rgba(11,12,12,.94);border-bottom:1px solid var(--line)}
+.bar{max-width:820px;margin:0 auto;padding:0 clamp(20px,5vw,40px);height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--bone);font-weight:900;font-variation-settings:"wdth" 112;font-size:22px;letter-spacing:.04em}
+.brand svg{width:24px;height:24px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:15px;color:#c9c6bf;text-decoration:none}
+.back:hover{color:var(--bone)}
+main{max-width:820px;margin:0 auto;padding:clamp(36px,7vw,72px) clamp(20px,5vw,40px) 64px}
+.tabs{display:flex;gap:6px;margin-bottom:28px;overflow-x:auto}
+.tabs a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:#c9c6bf;text-decoration:none;white-space:nowrap}
+.tabs a[aria-current]{background:var(--bone);color:var(--ink);border-color:var(--bone);font-weight:700}
+.eyebrow{font-size:14px;font-weight:700;color:var(--accent)}
+h1{font-weight:900;font-variation-settings:"wdth" 112;text-transform:uppercase;letter-spacing:-.01em;line-height:.98;color:var(--bone);font-size:clamp(36px,6vw,60px);margin:10px 0 14px}
+h2{font-weight:900;font-variation-settings:"wdth" 112;text-transform:uppercase;font-size:20px;letter-spacing:.01em;line-height:1.2;color:var(--bone);margin-bottom:12px}
+.lede{font-size:18px;color:#c9c6bf;max-width:600px}
+.card{background:var(--ink-2);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,32px);margin:28px 0}
+form{display:grid;gap:20px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+label,.lbl{display:block;font-size:14px;font-weight:700;color:var(--bone);margin-bottom:8px}
+fieldset{border:0}
+legend{font-size:14px;font-weight:700;color:var(--bone);margin-bottom:8px}
+input,select{width:100%;min-height:50px;background:var(--ink);border:1px solid var(--line);border-radius:12px;color:var(--bone);font:inherit;font-size:17px;padding:0 14px}
+select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,#9a9893 50%),linear-gradient(135deg,#9a9893 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.unit{position:relative}.unit input{padding-right:44px}.unit span{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--mute);pointer-events:none}
+.seg{display:flex;gap:4px;background:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg label{flex:1;margin:0;position:relative}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:999px;font-size:15px;font-weight:600;color:#c9c6bf;cursor:pointer;text-align:center;padding:0 8px;line-height:1.2}
+.seg input:checked+span{background:var(--accent);color:#04110f}
+.seg input:focus-visible+span{outline:2px solid var(--bone);outline-offset:2px}
+.top{display:flex;justify-content:flex-end}
+.top .seg{width:auto}.top .seg span{padding:0 14px;min-height:36px;font-size:14px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border:0;border-radius:999px;background:var(--accent);color:#04110f;font:inherit;font-weight:800;text-transform:uppercase;font-size:15px;letter-spacing:.02em;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--bone);border:1px solid #3a3f3d}
+.err{color:#ff9a8a;font-size:15px}
+.result{margin-top:8px;border-top:1px solid var(--line);padding-top:24px}
+.result[hidden]{display:none}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:520px){.kpis{grid-template-columns:minmax(0,1fr)}}
+.kpi{background:var(--ink);border:1px solid var(--line);border-radius:16px;padding:16px}
+.kpi.main{border-color:var(--accent)}
+.kpi small{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.kpi b{display:block;font-weight:900;font-variation-settings:"wdth" 112;font-size:clamp(30px,5vw,40px);line-height:1.1;color:var(--bone);margin:6px 0 2px}
+.kpi em{font-style:normal;font-size:14px;color:var(--mute)}
+.big{font-weight:900;font-variation-settings:"wdth" 112;font-size:clamp(56px,12vw,96px);line-height:1;color:var(--bone)}
+.sub{color:#c9c6bf;margin-top:8px}
+.ladder{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.ladder span{min-width:52px;text-align:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font-size:14px;color:var(--mute)}
+.ladder span.now{border-color:#3a3f3d;color:var(--bone)}
+.ladder span.next{background:var(--accent);border-color:var(--accent);color:#04110f;font-weight:800}
+.cta{margin-top:24px;padding:20px;border-radius:16px;background:linear-gradient(180deg,#10201d,#0f1514);border:1px solid #1d3a35}
+.cta p{color:var(--bone);margin-bottom:14px}
+.fine{font-size:14px;color:var(--mute);margin-top:16px}
+section{padding:28px 0;border-top:1px solid var(--line)}
+p+p{margin-top:12px}
+strong{color:var(--bone)}
+ul{padding-left:20px}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font-weight:700;color:var(--bone)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--mute)}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:16px}
+footer{border-top:1px solid var(--line)}
+.foot{max-width:820px;margin:0 auto;padding:28px clamp(20px,5vw,40px) 40px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:14px;color:var(--mute)}
+.foot span{display:flex;flex-wrap:wrap;gap:4px 20px}
+.foot a{display:inline-flex;align-items:center;min-height:44px;color:#c9c6bf;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.menu-btn{position:relative;z-index:41;width:48px;height:48px;border:0;background:none;cursor:pointer;margin-right:-10px}
+.menu-btn span{position:absolute;left:12px;right:12px;height:2px;background:var(--bone);transition:transform .35s,top .35s}
+.menu-btn span:first-child{top:19px}.menu-btn span:last-child{top:27px;left:20px}
+.menu-open .menu-btn span:first-child{top:23px;transform:rotate(45deg)}
+.menu-open .menu-btn span:last-child{top:23px;left:12px;transform:rotate(-45deg)}
+.menu{position:fixed;inset:0;z-index:4;background:var(--ink);display:flex;flex-direction:column;justify-content:space-between;padding:96px clamp(20px,5vw,40px) clamp(28px,5vh,56px);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s;overflow-y:auto}
+.menu-open .menu{opacity:1;visibility:visible;transition:opacity .3s}
+.menu ol{list-style:none;max-width:820px;width:100%;margin:0 auto}
+.menu li{border-top:1px solid var(--line)}.menu li:last-child{border-bottom:1px solid var(--line)}
+.menu ol a{display:block;padding:14px 0;text-decoration:none;font-weight:900;font-variation-settings:"wdth" 112;text-transform:uppercase;font-size:clamp(34px,8vw,72px);line-height:1;color:var(--bone)}
+.menu ol a:hover{color:var(--accent)}
+.menu-foot{max-width:820px;width:100%;margin:32px auto 0}
+body.menu-open{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.menu,.menu-btn span{transition:none}}
+
+.ph{border-top:1px solid var(--line)}
+.ph summary{min-height:72px;padding:16px 0}
+.ph summary span{display:block}
+.ph summary small{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.ph summary b{font-weight:900;font-variation-settings:"wdth" 112;text-transform:uppercase;font-size:22px;color:var(--bone)}
+.ph summary em{display:block;font-style:normal;font-size:14px;color:var(--mute);font-weight:400}
+.wk{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px}
+.ls{list-style:none;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:8px}
+.ls li{margin:0;border-top:1px solid var(--line)}.ls li:first-child{border-top:0}
+.ls a,.ls div{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:10px 16px;text-decoration:none;color:#c9c6bf;font-size:16px}
+.ls a{color:var(--bone);background:var(--ink-2)}
+.ls a:hover{background:var(--ink-3)}
+.ls i{flex-shrink:0;font-style:normal;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.ls a i{color:#04110f;background:var(--accent);padding:4px 10px;border-radius:999px}
+.ls div i{color:var(--mute)}
+.ls svg{width:14px;height:14px;vertical-align:-2px;margin-right:4px}
+.free{display:grid;gap:10px;margin:24px 0 8px}
+.free a{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--ink-2);text-decoration:none;color:var(--bone)}
+.free a small{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.free a:hover{border-color:#3a3f3d}
+article p{font-size:18px;color:#d4d1cb}
+article p+p{margin-top:16px}
+.try{margin-top:28px;padding:20px;border-radius:16px;border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--ink-2)}
+.try small{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.try p{font-size:17px;color:var(--bone)}
+.crumb{font-size:14px;margin-bottom:20px}.crumb a{color:var(--mute);text-decoration:none}.crumb a:hover{color:var(--bone)}
+</style></head><body>
+<header><div class="bar"><a class="brand" href="/"><svg viewBox="-420 -420 840 840" aria-hidden="true"><g fill="none" stroke="#1fbfa8"><circle r="360" stroke-width="60"/><circle r="230" stroke-width="60"/></g><circle r="90" fill="#1fbfa8"/></svg>OMR</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button></div></header>
+<div class="menu" id="menu" aria-hidden="true"><ol>
+<li><a href="/">Home</a></li><li><a href="/macro-calculator/">Macros</a></li><li><a href="/fasting-calculator/">Fasting</a></li><li><a href="/kettlebell-calculator/">Kettlebells</a></li><li><a href="/lessons/">Lessons</a></li><li><a href="/#pricing">Pricing</a></li></ol>
+<div class="menu-foot"><a class="btn" href="https://play.google.com/store/apps/details?id=com.omrfitness.app" rel="noopener">Try OMR free</a></div></div>
+<main>
+<p class="crumb"><a href="/lessons/">← Lesson library</a></p>
+<div class="eyebrow">Week 15 · Day 1 · Progress · 2 min read</div>
+<h1>What a plateau really is</h1>
+<p class="lede">A week without change isn’t a plateau. Three or four weeks of a flat trend might be.</p>
+<article style="margin-top:28px"><p>Water, food, stress and hormones can hide fat loss for a week or two.</p><p>A real plateau is when your weekly average stays flat for three to four weeks while you’re sticking to the plan.</p><p>Before changing anything, check you really have been consistent.</p></article>
+<div class="try"><small>Try today</small><p>Look at your weekly averages for the last four weeks. Is it a true plateau?</p></div>
+<div class="cta"><p>This is one of 182 lessons in OMR. A new one unlocks every day, alongside your meals, training and sleep.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.omrfitness.app" rel="noopener">Try OMR free</a><p class="fine" style="margin:12px 0 0">7 days free · No card needed · iPhone coming soon</p></div>
+<section style="margin-top:32px"><h2>More free lessons</h2><div class="free"><a href="/lessons/what-macros-are/"><small>Week 2 · Day 2 · Nutrition</small>Macros in plain English</a><a href="/lessons/labels-in-60-seconds/"><small>Week 2 · Day 4 · Nutrition</small>Reading a food label in 60 seconds</a><a href="/lessons/how-much-protein/"><small>Week 11 · Day 1 · Nutrition</small>How much protein do you really need?</a><a href="/lessons/eating-window/"><small>Week 1 · Day 3 · Habits</small>What your eating window really does</a><a href="/lessons/progressive-overload/"><small>Week 5 · Day 2 · Training</small>Progressive overload, simply</a></div></section>
+<p class="fine">General guidance for adults 18+, not medical advice. If you have a health condition, are pregnant or are unsure, speak to your GP first.</p></main>
+<footer><div class="foot"><span>© 2026 OMR · Optimised Macro Result</span><span><a href="/macro-calculator/">Macro calculator</a><a href="/fasting-calculator/">Fasting calculator</a><a href="/kettlebell-calculator/">Kettlebell calculator</a><a href="/lessons/">Lessons</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></span></div></footer>
+<script>(function(){var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');function s(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');m.setAttribute('aria-hidden',!o)}b.addEventListener('click',function(){s(!document.body.classList.contains('menu-open'))});document.addEventListener('keydown',function(ev){if(ev.key==='Escape')s(false)})})();</script>
+</body></html>
