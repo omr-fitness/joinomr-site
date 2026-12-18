@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta name="color-scheme" content="dark only"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kettlebell calculator: when to go up a weight | OMR</title><meta name="description" content="Free kettlebell progression calculator. Find out whether to move up a bell or stay, using the same rule as OMR's Kettlebell Builder."><meta name="theme-color" content="#08090a">
+<link rel="canonical" href="https://joinomr.com/kettlebell-calculator/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="OMR"><meta property="og:title" content="Kettlebell calculator: when to go up a weight | OMR">
+<meta property="og:description" content="Free kettlebell progression calculator. Find out whether to move up a bell or stay, using the same rule as OMR's Kettlebell Builder."><meta property="og:url" content="https://joinomr.com/kettlebell-calculator/">
+<meta property="og:image" content="https://joinomr.com/media/share.jpg?v=2"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-420 -420 840 840'%3E%3Crect x='-420' y='-420' width='840' height='840' fill='%230b0c0c'/%3E%3Cg fill='none' stroke='%231fbfa8'%3E%3Ccircle r='360' stroke-width='60'/%3E%3Ccircle r='230' stroke-width='60'/%3E%3C/g%3E%3Ccircle r='90' fill='%231fbfa8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b0c0c;--ink-2:#151817;--ink-3:#1c201f;--line:#262a29;--bone:#f1efea;--mute:#9a9893;--accent:#1fbfa8}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{background:var(--ink);color:#d4d1cb;font-family:Archivo,system-ui,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--bone)}
+header{position:sticky;top:0;z-index:5;background:rgba(11,12,12,.94);border-bottom:1px solid var(--line)}
+.bar{max-width:820px;margin:0 auto;padding:0 clamp(20px,5vw,40px);height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--bone);font-weight:900;font-variation-settings:"wdth" 112;font-size:22px;letter-spacing:.04em}
+.brand svg{width:24px;height:24px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:15px;color:#c9c6bf;text-decoration:none}
+.back:hover{color:var(--bone)}
+main{max-width:820px;margin:0 auto;padding:clamp(36px,7vw,72px) clamp(20px,5vw,40px) 64px}
+.tabs{display:flex;gap:6px;margin-bottom:28px;overflow-x:auto}
+.tabs a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:#c9c6bf;text-decoration:none;white-space:nowrap}
+.tabs a[aria-current]{background:var(--bone);color:var(--ink);border-color:var(--bone);font-weight:700}
+.eyebrow{font-size:14px;font-weight:700;color:var(--accent)}
+h1{font-weight:900;font-variation-settings:"wdth" 112;text-transform:uppercase;letter-spacing:-.01em;line-height:.98;color:var(--bone);font-size:clamp(36px,6vw,60px);margin:10px 0 14px}
+h2{font-weight:900;font-variation-settings:"wdth" 112;text-transform:uppercase;font-size:20px;letter-spacing:.01em;line-height:1.2;color:var(--bone);margin-bottom:12px}
+.lede{font-size:18px;color:#c9c6bf;max-width:600px}
+.card{background:var(--ink-2);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,32px);margin:28px 0}
+form{display:grid;gap:20px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+label,.lbl{display:block;font-size:14px;font-weight:700;color:var(--bone);margin-bottom:8px}
+fieldset{border:0}
+legend{font-size:14px;font-weight:700;color:var(--bone);margin-bottom:8px}
+input,select{width:100%;min-height:50px;background:var(--ink);border:1px solid var(--line);border-radius:12px;color:var(--bone);font:inherit;font-size:17px;padding:0 14px}
+select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,#9a9893 50%),linear-gradient(135deg,#9a9893 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.unit{position:relative}.unit input{padding-right:44px}.unit span{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--mute);pointer-events:none}
+.seg{display:flex;gap:4px;background:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg label{flex:1;margin:0;position:relative}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:999px;font-size:15px;font-weight:600;color:#c9c6bf;cursor:pointer;text-align:center;padding:0 8px;line-height:1.2}
+.seg input:checked+span{background:var(--accent);color:#04110f}
+.seg input:focus-visible+span{outline:2px solid var(--bone);outline-offset:2px}
+.top{display:flex;justify-content:flex-end}
+.top .seg{width:auto}.top .seg span{padding:0 14px;min-height:36px;font-size:14px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border:0;border-radius:999px;background:var(--accent);color:#04110f;font:inherit;font-weight:800;text-transform:uppercase;font-size:15px;letter-spacing:.02em;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--bone);border:1px solid #3a3f3d}
+.err{color:#ff9a8a;font-size:15px}
+.result{margin-top:8px;border-top:1px solid var(--line);padding-top:24px}
+.result[hidden]{display:none}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:520px){.kpis{grid-template-columns:minmax(0,1fr)}}
+.kpi{background:var(--ink);border:1px solid var(--line);border-radius:16px;padding:16px}
+.kpi.main{border-color:var(--accent)}
+.kpi small{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.kpi b{display:block;font-weight:900;font-variation-settings:"wdth" 112;font-size:clamp(30px,5vw,40px);line-height:1.1;color:var(--bone);margin:6px 0 2px}
+.kpi em{font-style:normal;font-size:14px;color:var(--mute)}
+.big{font-weight:900;font-variation-settings:"wdth" 112;font-size:clamp(56px,12vw,96px);line-height:1;color:var(--bone)}
+.sub{color:#c9c6bf;margin-top:8px}
+.ladder{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.ladder span{min-width:52px;text-align:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font-size:14px;color:var(--mute)}
+.ladder span.now{border-color:#3a3f3d;color:var(--bone)}
+.ladder span.next{background:var(--accent);border-color:var(--accent);color:#04110f;font-weight:800}
+.cta{margin-top:24px;padding:20px;border-radius:16px;background:linear-gradient(180deg,#10201d,#0f1514);border:1px solid #1d3a35}
+.cta p{color:var(--bone);margin-bottom:14px}
+.fine{font-size:14px;color:var(--mute);margin-top:16px}
+section{padding:28px 0;border-top:1px solid var(--line)}
+p+p{margin-top:12px}
+strong{color:var(--bone)}
+ul{padding-left:20px}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font-weight:700;color:var(--bone)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--mute)}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:16px}
+footer{border-top:1px solid var(--line)}
+.foot{max-width:820px;margin:0 auto;padding:28px clamp(20px,5vw,40px) 40px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:14px;color:var(--mute)}
+.foot span{display:flex;flex-wrap:wrap;gap:4px 20px}
+.foot a{display:inline-flex;align-items:center;min-height:44px;color:#c9c6bf;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style></head><body>
+<header><div class="bar"><a class="brand" href="/"><svg viewBox="-420 -420 840 840" aria-hidden="true"><g fill="none" stroke="#1fbfa8"><circle r="360" stroke-width="60"/><circle r="230" stroke-width="60"/></g><circle r="90" fill="#1fbfa8"/></svg>OMR</a><a class="back" href="/">← joinomr.com</a></div></header>
+<main>
+<nav class="tabs" aria-label="Free calculators"><a href="/macro-calculator/">Macros</a><a href="/sleep-calculator/">Sleep</a><a href="/kettlebell-calculator/" aria-current="page">Kettlebells</a></nav>
+<div class="eyebrow">Free tool</div><h1>Kettlebell calculator</h1>
+<p class="lede">Not sure whether to move up a bell? Tell us how your last session went and we'll tell you what to pick up next.</p>
+<div class="card">
+<form id="f" novalidate>
+  <div><label for="cur">Which kettlebell are you using now?</label><select id="cur"><option value="0">I'm new to kettlebells</option><option value="8">8 kg</option><option value="12" selected>12 kg</option><option value="16">16 kg</option><option value="20">20 kg</option><option value="24">24 kg</option><option value="28">28 kg</option><option value="32">32 kg</option><option value="40">40 kg</option><option value="44">44 kg</option><option value="48">48 kg</option></select></div>
+  <fieldset id="hitWrap"><legend>In your last session, did you hit the top of the rep range on every set?</legend><div class="seg">
+    <label><input type="radio" name="hit" value="yes" checked><span>Yes, every set</span></label>
+    <label><input type="radio" name="hit" value="no"><span>Not every set</span></label></div></fieldset>
+  <button class="btn" type="submit">What next?</button>
+</form>
+<div class="result" id="res" hidden aria-live="polite">
+  <small class="eyebrow" id="lab">Next session</small>
+  <div class="big" id="next">16 kg</div>
+  <p class="sub" id="line"></p>
+  <div class="ladder" id="ladder" aria-hidden="true"></div>
+  <div class="cta"><p>OMR does this for you: it logs every set and tells you which bell to pick up next, across a 26-week programme.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.omrfitness.app" rel="noopener">Try OMR free</a><p class="fine" style="margin:12px 0 0">7 days free · No card needed · iPhone coming soon</p></div>
+</div>
+<p class="fine">General guidance for adults 18+, not medical advice. Good form comes before heavier weight. Stop if you feel pain, dizziness or shortness of breath, and speak to your GP or a physio if you're coming back from an injury.</p></div>
+
+<section><h2>How it works</h2>
+<p>This is the same rule the OMR app uses in Kettlebell Builder:</p>
+<ul><li><strong>New to kettlebells?</strong> Start at 8 kg.</li>
+<li><strong>Hit the top of the rep range on every set?</strong> Move up to the next bell.</li>
+<li><strong>Missed it on any set?</strong> Stay at the same weight next time and go again.</li></ul>
+<p>The ladder goes 8, 12, 16, 20, 24, 28, 32 and 40 kg, then up 4 kg at a time.</p></section>
+<section><h2>Questions</h2>
+<details><summary>What does "top of the rep range" mean?</summary><p>If a set says 8 to 12 reps, the top is 12. Hit 12 clean reps on every set and you're ready to move up.</p></details>
+<details><summary>Is 8 kg too light for me?</summary><p>It's a safe place to learn the movements. If every set feels easy, you'll move up quickly, often within a session or two.</p></details>
+<details><summary>Why jump 4 kg at a time?</summary><p>Most kettlebells come in 4 kg steps. If a jump feels too big, stay at the lighter bell and add a rep or two per set first.</p></details>
+</section>
+</main>
+<footer><div class="foot"><span>© 2026 OMR · Optimised Macro Result</span><span><a href="/macro-calculator/">Macro calculator</a><a href="/sleep-calculator/">Sleep calculator</a><a href="/kettlebell-calculator/">Kettlebell calculator</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></span></div></footer>
+<script>
+(function(){
+var L=[8,12,16,20,24,28,32,40];
+var f=document.getElementById('f'),res=document.getElementById('res'),cur=document.getElementById('cur');
+function up(w){var i=L.indexOf(w);if(i>-1&&i<L.length-1)return L[i+1];return w+4}
+function toggle(){document.getElementById('hitWrap').hidden=cur.value==='0'}
+cur.addEventListener('change',toggle);toggle();
+f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var w=parseInt(cur.value,10),hit=f.querySelector('input[name="hit"]:checked').value==='yes',next,line,lab='Next session';
+  if(w===0){next=8;lab='Start with';line='Learn the movements at 8 kg. Once you hit the top of the rep range on every set, move up to 12 kg.'}
+  else if(hit){next=up(w);line='You earned it. Move up from '+w+' kg to '+next+' kg.'}
+  else{next=w;lab='Stay at';line='Stay at '+w+' kg and go again. Move up once every set reaches the top of the rep range.'}
+  document.getElementById('lab').textContent=lab;
+  document.getElementById('next').textContent=next+' kg';
+  document.getElementById('line').textContent=line;
+  var show=L.slice();var m=Math.max(next,w);while(show[show.length-1]<m)show.push(show[show.length-1]+4);
+  document.getElementById('ladder').innerHTML=show.map(function(x){return '<span class="'+(x===next?'next':(x===w?'now':''))+'">'+x+'</span>'}).join('');
+  res.hidden=false;res.scrollIntoView({behavior:'smooth',block:'start'});
+});
+})();</script>
+</body></html>
