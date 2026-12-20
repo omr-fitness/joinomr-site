@@ -228,7 +228,15 @@ dialog p{color:#c9c6bf;font-size:16px;margin-bottom:22px}
   .demo.reveal{transform:translateY(34px) scale(.93);transition:opacity .9s ease-out,transform 1.2s cubic-bezier(.2,.8,.2,1)}
   .demo.reveal.in{transform:none}
 }
-.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.center .cta{justify-content:center}.pill.iosbtn{background:none;border:1.5px solid var(--bone);color:var(--bone);cursor:pointer}.pill.iosbtn:hover{background:var(--bone);color:var(--ink)}@media(max-width:560px){.cta .pill{width:100%}}.demo{width:min(300px,74vw);margin:clamp(40px,6vw,64px) auto 0;border-radius:28px;overflow:hidden;box-shadow:0 0 0 6px #1c201f,0 40px 80px rgba(0,0,0,.6);aspect-ratio:540/1200;background:#03090b}.demo video{display:block;width:100%;height:100%;object-fit:cover}.steps{list-style:none;padding:0;margin:26px auto 0;max-width:34ch;text-align:left;color:#d4d1cb;font-size:17px}.steps li{padding:10px 0;border-bottom:1px solid var(--line)}.steps b{color:var(--accent);margin-right:10px}</style>
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.center .cta{justify-content:center}.pill.iosbtn{background:none;border:1.5px solid var(--bone);color:var(--bone);cursor:pointer}.pill.iosbtn:hover{background:var(--bone);color:var(--ink)}@media(max-width:560px){.cta .pill{width:100%}}.demo{width:min(300px,74vw);margin:clamp(40px,6vw,64px) auto 0;border-radius:28px;overflow:hidden;box-shadow:0 0 0 6px #1c201f,0 40px 80px rgba(0,0,0,.6);aspect-ratio:540/1200;background:#03090b}.demo video{display:block;width:100%;height:100%;object-fit:cover}.steps{list-style:none;padding:0;margin:26px auto 0;max-width:34ch;text-align:left;color:#d4d1cb;font-size:17px}.steps li{padding:10px 0;border-bottom:1px solid var(--line)}.steps b{color:var(--accent);margin-right:10px}.sticky{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;border-radius:999px;background:rgba(21,24,23,.94);border:1px solid #2c3130;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px rgba(0,0,0,.5);transform:translateY(160%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s}
+.sticky.on{transform:none;visibility:visible;transition:transform .35s ease}
+.sticky .t{display:flex;align-items:center;gap:10px;min-width:0;font-size:14px;color:#c9c6bf;line-height:1.2}
+.sticky .t svg{width:22px;height:22px;flex:none}
+.sticky .t b{display:block;color:var(--bone);font-size:15px}
+.sticky a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--accent);color:#04110f;font-weight:800;font-size:14px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+@media (min-width:760px){.sticky{display:none}}
+@media (prefers-reduced-motion:reduce){.sticky{transition:none}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -465,5 +473,12 @@ dialog p{color:#c9c6bf;font-size:16px;margin-bottom:22px}
   window.addEventListener('pagehide',function(){if(pending)send('',true).catch(function(){})});
 }
 </script>
+<div class="sticky" id="sticky" aria-hidden="true"><span class="t"><svg viewBox="-420 -420 840 840" aria-hidden="true"><g fill="none" stroke="#1fbfa8"><circle r="360" stroke-width="60"/><circle r="230" stroke-width="60"/></g><circle r="90" fill="#1fbfa8"/></svg><span><b>OMR</b>7 days free</span></span><a href="https://play.google.com/store/apps/details?id=com.omrfitness.app" rel="noopener" data-play tabindex="-1">Google Play</a></div>
+<script>(function(){var st=document.getElementById('sticky');if(!st||!('IntersectionObserver' in window))return;
+var hero=document.querySelector('.hero .cta'),blockers=[document.getElementById('pricing'),document.querySelector('footer')],pastHero=false,near={};
+function upd(){var on=pastHero&&!near[0]&&!near[1]&&!document.body.classList.contains('menu-open');st.classList.toggle('on',on);st.setAttribute('aria-hidden',!on);st.querySelector('a').tabIndex=on?0:-1}
+new IntersectionObserver(function(e){pastHero=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;upd()}).observe(hero);
+blockers.forEach(function(b,i){if(b)new IntersectionObserver(function(e){near[i]=e[0].isIntersecting;upd()}).observe(b)});
+new MutationObserver(upd).observe(document.body,{attributes:true,attributeFilter:['class']});})();</script>
 </body>
 </html>
