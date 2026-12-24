@@ -238,6 +238,7 @@ dialog p{color:#c9c6bf;font-size:16px;margin-bottom:22px}
 @media (min-width:760px){.sticky{display:none}}
 @media (prefers-reduced-motion:reduce){.sticky{transition:none}}
 </style>
+<noscript><style>.reveal,.prices.reveal .price,.phones.reveal img{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
 </head>
 <body>
 <header><div class="wrap">
@@ -406,7 +407,11 @@ dialog p{color:#c9c6bf;font-size:16px;margin-bottom:22px}
       el.textContent='0';requestAnimationFrame(step)})},{threshold:.6});
     document.querySelectorAll('.stat .big').forEach(function(e){co.observe(e)});}
   var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}else{
+  // Links opened inside social apps show everything at once; elsewhere nothing stays hidden for long.
+  var inApp=/Snapchat|Instagram|FBAN|FBAV|TikTok|musical_ly|BytedanceWebview|; wv\)/i.test(navigator.userAgent);
+  function showAll(){els.forEach(function(e){e.classList.add('in')})}
+  setTimeout(showAll,2500);
+  if(inApp||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}else{
   var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
   els.forEach(function(e){io.observe(e)});}
   var mb=document.querySelector('.menu-btn'),mn=document.getElementById('menu');
