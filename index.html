@@ -69,6 +69,10 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .menu .join{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 30px;border:0;border-radius:999px;background:var(--accent);color:#04110f;font:800 16px Archivo,system-ui,sans-serif;text-transform:uppercase;cursor:pointer}
 .menu .join svg{width:18px;height:18px}
 body.menu-open{overflow:hidden}
+/* New Year offer: shows itself 26 Dec 00:00 to 31 Jan 23:00 UK time, then hides */
+.offer{display:none;background:var(--accent);color:#04110f;text-align:center;text-decoration:none;padding:11px var(--pad);line-height:1.3}
+.offer b,.offer small{text-wrap:balance}.offer b{display:block;font-weight:800;font-size:15px}.offer small{display:block;font-size:12px;font-weight:500;margin-top:3px}
+.offer-on .offer{display:block}.offer-on header.solid .offer,.menu-open .offer{display:none!important}
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:110px 0 64px;overflow:hidden}
 .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%;opacity:.55}
@@ -241,7 +245,9 @@ dialog p{color:#c9c6bf;font-size:16px;margin-bottom:22px}
 <noscript><style>.reveal,.prices.reveal .price,.phones.reveal img{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
 </head>
 <body>
-<header><div class="wrap">
+<header><a class="offer" href="#pricing"><b>New Year offer: £4.99 a month for your first 6 months. Ends 31 Jan.</b><small>New subscribers only. Then £12.99 a month. Cancel any time in Google Play. UK only.</small></a>
+<script>(function(){var n=Date.now();if(n>=Date.UTC(2026,11,26)&&n<Date.UTC(2027,0,31,23))document.documentElement.classList.add('offer-on')})()</script>
+<div class="wrap">
   <a class="mark" href="#" aria-label="OMR home"><svg viewBox="-420 -420 840 840" aria-hidden="true"><g fill="none" stroke="#1fbfa8"><circle r="360" stroke-width="70"/><circle r="215" stroke-width="70"/></g><circle r="85" fill="#1fbfa8"/></svg>OMR</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
 </div></header>
