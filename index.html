@@ -142,6 +142,9 @@ body.menu-open{overflow:hidden}
 .price .big{font-size:clamp(40px,5vw,60px);margin:10px 0 6px}
 .price p{font-size:15px;color:var(--mute)}
 .price .tag{font-size:13px;font-weight:700;color:var(--accent)}
+/* while the New Year offer is on, the monthly card leads with it */
+.price .deal,.offer-on .price .usual{display:none}.offer-on .price .deal{display:block}
+.offer-on .price.monthly{border-color:var(--accent)}.offer-on .price.best{border-color:var(--line)}
 .note{margin-top:22px;font-size:14px;color:var(--mute)}
 @media(max-width:760px){.prices{grid-template-columns:1fr}}
 /* faq */
@@ -327,7 +330,7 @@ dialog p{color:#c9c6bf;font-size:16px;margin-bottom:22px}
     <h2 id="pr-h" class="reveal">Simple pricing</h2>
     <div class="prices reveal">
       <div class="price"><span class="tag">Start</span><div class="big">7 days</div><p>Free. No card needed.</p></div>
-      <div class="price"><span class="tag">Monthly</span><div class="big">£12.99</div><p>A month. Everything included.</p></div>
+      <div class="price monthly"><div class="usual"><span class="tag">Monthly</span><div class="big">£12.99</div><p>A month. Everything included.</p></div><div class="deal"><span class="tag">New Year offer</span><div class="big">£4.99</div><p>A month for 6 months, then £12.99 a month. New subscribers. Ends 31 Jan.</p></div></div>
       <div class="price best"><span class="tag">Yearly</span><div class="big">£99</div><p>A year. About £8.25 a month.</p></div>
     </div>
     <p class="note">Cancel anytime in Google Play. Renewal options are shown at checkout. Payments on Android are handled by Google Play.</p>
